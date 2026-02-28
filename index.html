@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nodir | 30 Kunlik Premium Transformatsiya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif}
+
+body{
+  background:#0f0f13;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:linear-gradient(135deg,#1f1f2e,#0f0f13);
+  padding:20px;
+}
+
+.hero h1{
+  font-size:50px;
+  font-weight:800;
+  background:linear-gradient(90deg,#ff4d6d,#ff9e00);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{opacity:.8;margin-top:10px}
+
+.btn{
+  margin-top:30px;
+  padding:14px 35px;
+  border-radius:40px;
+  border:none;
+  background:linear-gradient(90deg,#ff4d6d,#ff9e00);
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+.btn:hover{transform:scale(1.08)}
+
+section{
+  padding:80px 10%;
+}
+
+.title{
+  font-size:32px;
+  font-weight:700;
+  margin-bottom:50px;
+  text-align:center;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:#181824;
+  border-radius:20px;
+  padding:25px;
+  transition:.4s;
+  box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  border-radius:15px;
+  margin-bottom:15px;
+}
+
+.card h3{
+  margin-bottom:10px;
+  color:#ff4d6d;
+}
+
+.card ul{list-style:none}
+.card li{margin:6px 0;opacity:.85}
+
+.progress-box{
+  max-width:600px;
+  margin:auto;
+  background:#181824;
+  padding:30px;
+  border-radius:20px;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:none;
+  border-radius:10px;
+  background:#222;
+  color:#fff;
+}
+
+.progress-bar{
+  height:15px;
+  background:#222;
+  border-radius:20px;
+  overflow:hidden;
+  margin-top:15px;
+}
+.progress{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg,#ff4d6d,#ff9e00);
+  transition:.5s;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  background:#14141c;
+  opacity:.6;
+}
+
+/* Modal */
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.85);
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+.modal iframe{
+  width:80%;
+  height:450px;
+  border-radius:15px;
+}
+.close{
+  position:absolute;
+  top:30px;
+  right:40px;
+  font-size:25px;
+  cursor:pointer;
+}
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 1024px){
+  section{
+    padding:60px 6%;
+  }
+}
+
+@media (max-width: 768px){
+
+  .hero{
+    padding:40px 15px;
+    min-height:80vh;
+  }
+
+  .hero h1{
+    font-size:28px;
+    line-height:1.3;
+  }
+
+  .hero p{
+    font-size:14px;
+  }
+
+  .title{
+    font-size:22px;
+    margin-bottom:30px;
+  }
+
+  section{
+    padding:50px 5%;
+  }
+
+  .grid{
+    grid-template-columns:1fr; /* 1 колонка */
+    gap:20px;
+  }
+
+  .card{
+    padding:18px;
+    border-radius:16px;
+  }
+
+  .card img{
+    height:180px;
+    object-fit:cover;
+  }
+
+  .card h3{
+    font-size:18px;
+  }
+
+  .card li{
+    font-size:14px;
+  }
+
+  .btn{
+    width:100%;
+    padding:12px;
+    font-size:14px;
+  }
+
+  .progress-box{
+    padding:20px;
+  }
+
+  input{
+    font-size:14px;
+  }
+
+  .modal iframe{
+    width:95%;
+    height:250px;
+  }
+
+  .close{
+    top:15px;
+    right:20px;
+    font-size:22px;
+  }
+}
+
+@media (max-width: 480px){
+
+  .hero h1{
+    font-size:22px;
+  }
+
+  .hero p{
+    font-size:13px;
+  }
+
+  .card img{
+    height:150px;
+  }
+
+  .card{
+    padding:15px;
+  }
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <h1>Nodir 30 Kunlik Transformatsiya</h1>
+  <p>34 yosh • 85 kg • 174 sm</p>
+  <p>Maqsad: -5–7 kg yog' yo'qotish</p>
+  <button class="btn" onclick="document.getElementById('program').scrollIntoView({behavior:'smooth'})">
+    Dasturga o'tish
+  </button>
+</div>
+<section id="program">
+  <div class="title">🏋 Gantel bilan Mashg'ulot Dasturi (Haftada 3 marta)</div>
+
+  <div class="grid">
+
+    <!-- 1 kun -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61">
+      <h3>Dushanba – Full Body</h3>
+      <ul>
+        <li>Goblet Squat 4×12</li>
+        <li>Dumbbell Bench Press 4×10</li>
+        <li>One Arm Row 4×10</li>
+        <li>Dumbbell Lunges 3×12</li>
+        <li>Shoulder Press 3×12</li>
+        <li>Plank 3×40 sec</li>
+        <li>Kardio 15–20 daqiqa</li>
+      </ul>
+      <button class="btn" onclick="openVideo('https://www.youtube.com/embed/MeIiIdhvXT4')">Texnika</button>
+    </div>
+
+    <!-- 2 kun -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b">
+      <h3>Chorshanba – Oyoq + Orqa</h3>
+      <ul>
+        <li>Romanian Deadlift 4×10</li>
+        <li>Dumbbell Step Up 3×12</li>
+        <li>Bent Over Row 4×10</li>
+        <li>Rear Delt Raise 3×15</li>
+        <li>Side Plank 3×30 sec</li>
+        <li>Kardio 20 daqiqa</li>
+      </ul>
+      <button class="btn" onclick="openVideo('https://www.youtube.com/embed/op9kVnSso6Q')">Texnika</button>
+    </div>
+
+    <!-- 3 kun -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+      <h3>Juma – Ko'krak + Qo'l</h3>
+      <ul>
+        <li>Incline Dumbbell Press 4×10</li>
+        <li>Dumbbell Fly 3×12</li>
+        <li>Biceps Curl 4×12</li>
+        <li>Hammer Curl 3×12</li>
+        <li>Overhead Triceps 3×12</li>
+        <li>Russian Twist 3×20</li>
+        <li>Kardio 20 daqiqa</li>
+      </ul>
+      <button class="btn" onclick="openVideo('https://www.youtube.com/embed/k6VQ8q2KqB8')">Texnika</button>
+    </div>
+
+  </div>
+</section>
+<section>
+  <div class="title">🥗 Oziqlanish Rejasi</div>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>🔥 Kunlik Kaloriya</h3>
+      <p>Taxminiy: <strong>1900–2100 kkal</strong></p>
+      <p>Maqsad: yog' kamaytirish, mushakni saqlash</p>
+    </div>
+
+    <div class="card">
+      <h3>🥩 Oqsil</h3>
+      <p>1.8–2 g × tana vazni</p>
+      <p>85 kg × 2 = <strong>170 g protein</strong></p>
+    </div>
+
+    <div class="card">
+      <h3>💧 Suv</h3>
+      <p>Kamida 2.5–3 litr har kuni</p>
+    </div>
+
+  </div>
+</section>
+<section>
+  <div class="title">📋 Namuna Kunlik Menu</div>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>🍳 Nonushta</h3>
+      <ul>
+        <li>3 ta tuxum</li>
+        <li>50g suli yormasi</li>
+        <li>Sabzavotlar</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>🍗 Tushlik</h3>
+      <ul>
+        <li>150g tovuq go'shti</li>
+        <li>100g guruch</li>
+        <li>Salat</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>🥩 Kechki Ovqat</h3>
+      <ul>
+        <li>150g mol go'shti yoki baliq</li>
+        <li>Sabzavot</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>🥜 Oraliq Ovqat</h3>
+      <ul>
+        <li>Tvorog yoki protein shake</li>
+        <li>Yong'oq</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+<section>
+  <div class="title">🚫 Cheklovlar</div>
+
+  <div class="card">
+    <ul>
+      <li>Shakarli ichimliklar ❌</li>
+      <li>Fast food ❌</li>
+      <li>Qovurilgan ovqat ❌</li>
+      <li>Spirtli ichimlik ❌</li>
+      <li>shirin gazlik ichimlik ❌</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="title">📊 Progress Kuzatuv</div>
+
+  <div class="progress-box">
+    <input type="number" id="start" placeholder="Boshlang'ich vazn">
+    <input type="number" id="current" placeholder="Hozirgi vazn">
+    <button class="btn" onclick="calc()">Hisoblash</button>
+
+    <h3 id="result" style="margin-top:15px;"></h3>
+
+    <div class="progress-bar">
+      <div class="progress" id="bar"></div>
+    </div>
+  </div>
+</section>
+<footer>
+© 2026 Nodir Premium Fitness Program
+</footer>
+
+<div class="modal" id="modal">
+  <span class="close" onclick="closeVideo()">✖</span>
+  <iframe id="frame" frameborder="0" allowfullscreen></iframe>
+</div>
+
+<script>
+function calc(){
+  const start=parseFloat(document.getElementById('start').value);
+  const current=parseFloat(document.getElementById('current').value);
+  if(!start||!current)return;
+
+  const lost=start-current;
+  document.getElementById('result').innerText="Yo'qotilgan vazn: "+lost.toFixed(1)+" kg";
+
+  let percent=(lost/7)*100;
+  if(percent<0)percent=0;
+  if(percent>100)percent=100;
+  document.getElementById('bar').style.width=percent+"%";
+}
+
+function openVideo(url){
+  document.getElementById('modal').style.display='flex';
+  document.getElementById('frame').src=url;
+}
+
+function closeVideo(){
+  document.getElementById('modal').style.display='none';
+  document.getElementById('frame').src='';
+}
+</script>
+
+</body>
+</html>
